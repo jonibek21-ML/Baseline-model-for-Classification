@@ -28,8 +28,7 @@ Ustunlar:
 - `Extent` (float)
 - `Perimeter` (float)
 - `Class` (object: Kecimen/Besni)
-
-> Dataset Kaggle’dan yuklab olinadi va project papkasiga `Raisin_Dataset.csv` nomi bilan qo‘yiladi.
-
+- 
 ---
+
 
